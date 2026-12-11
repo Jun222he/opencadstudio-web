@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.3",
-  "published_at": "2026-12-11T17:38:06Z",
-  "notes": "## v2026.49.3 全功能專業剖面系統（單面／3-4剖／階梯剖／旋轉剖）\n- 新增 3D 雙平面 3/4 實體剖面與 1/4 交集剖（雙面獨立 Stencil 實體封口、45° 剖面線與精確 L 形截線）\n- 新增 2D 階梯剖（Offset Section）：3D 半透明階梯帶預覽、點選 3D 孔位自動加階、ISO 128 實心接縫抑制與上方 1:1 俯視母圖 A-A 折線路徑\n- 新增 2D 旋轉剖（Aligned Section）：3D 中心軸與雙翼預覽、點孔對齊角度、法蘭多孔真實半徑展平與左側折角 V 形 A-A 端視圖\n- 新增剖面書籤，支援一鍵儲存與切換常用剖面設定",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.3",
+  "version": "2026.49.4",
+  "published_at": "2026-12-11T18:21:21Z",
+  "notes": "## v2026.49.4 2D 剖面圓弧與圓孔精準重建修正\n\n- 升級圓弧擬合為 Kåsa + 高斯牛頓幾何精修，支援 3 弦短弧、不等長弦與微細三角切弦（0.019mm），並將閉合迴路自動旋轉至最佳轉角起點，杜絕圓弧在任意剖切偏移下退化成碎線。\n- 新增單弦弓高、實質弦數與弦長-轉角幾何一致性防護，確保長直線＋斜錐面或 45° 倒角永不誤判為假圓弧。\n- 新增 HLR 投影圓周碎線去重與同心互補圓弧自動合併升格為完整 CIRCLE，徹底清除圓孔重疊毛邊線。",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.4",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.3/OpenCADStudio-2026.49.3-windows-x64.zip",
-    "size": 117685746,
-    "sha256": "82988638265cf4e957fbdbd71af2ef0aadd4d98284e881409d8e16bee69e59ca"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.4/OpenCADStudio-2026.49.4-windows-x64.zip",
+    "size": 117690133,
+    "sha256": "7e8bf773325a45c87f018b5fe41239d766c33a597a2c9faa7d226d1395c650b4"
   }
 }
