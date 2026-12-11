@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.2",
-  "published_at": "2026-12-11T16:52:25Z",
-  "notes": "## v2026.49.2 自由 3D 剖面與 CNC 工程圖升級\n- 新增任意角度旋轉／俯仰斜剖面（含 0°/30°/45°/60°/90° 快捷與 2D 端視圖真實傾斜 A-A 剖切線）\n- 新增 3D 幾何直接定面：點面定剖、點點定位（鎖點）、三點定面\n- 新增 3D 視埠內互動式剖面操控桿（直接拖曳箭頭推拉位置、拖曳旋轉弧調整角度，按住 Shift 15° 吸附）\n- 新增 2D 轉圖「剖面深度限制 (Section Depth)」，可濾除遠處背景雜線",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.2",
+  "version": "2026.49.3",
+  "published_at": "2026-12-11T17:38:06Z",
+  "notes": "## v2026.49.3 全功能專業剖面系統（單面／3-4剖／階梯剖／旋轉剖）\n- 新增 3D 雙平面 3/4 實體剖面與 1/4 交集剖（雙面獨立 Stencil 實體封口、45° 剖面線與精確 L 形截線）\n- 新增 2D 階梯剖（Offset Section）：3D 半透明階梯帶預覽、點選 3D 孔位自動加階、ISO 128 實心接縫抑制與上方 1:1 俯視母圖 A-A 折線路徑\n- 新增 2D 旋轉剖（Aligned Section）：3D 中心軸與雙翼預覽、點孔對齊角度、法蘭多孔真實半徑展平與左側折角 V 形 A-A 端視圖\n- 新增剖面書籤，支援一鍵儲存與切換常用剖面設定",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.3",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.2/OpenCADStudio-2026.49.2-windows-x64.zip",
-    "size": 117672987,
-    "sha256": "eab20d63cea96f29968e12c8f7ee03aa88b08017fd5606ef258e0d63e26110c7"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.3/OpenCADStudio-2026.49.3-windows-x64.zip",
+    "size": 117685746,
+    "sha256": "82988638265cf4e957fbdbd71af2ef0aadd4d98284e881409d8e16bee69e59ca"
   }
 }
