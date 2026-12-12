@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.8",
-  "published_at": "2026-12-12T06:40:10Z",
-  "notes": "## v2026.49.8 SolidWorks 級 3D 智慧幾何量測系統\n- 新增 B-rep 幾何特徵解析量測（自動辨識內孔 Ø、外圓柱 Ø、圓角 R、球面 R、圓錐角、平面法線與面積）\n- 智慧雙特徵量測：平行面垂直面距／二面夾角、雙孔孔心距／最小壁厚／最大外距／同軸 ΔR、圓柱軸心至平面距、三點空間夾角與 ΔX/ΔY/ΔZ 正交投影虛線\n- 全面移除巨型黃球，改為固定螢幕像素銳利鎖點準星、即時懸停特徵徽章、多筆量測紀錄清單與一鍵複製數值\n- 2D 工程圖選項「顯示隱藏線」預設關閉（清爽 HLR）並加寬視圖標題底線",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.8",
+  "version": "2026.49.9",
+  "published_at": "2026-12-12T13:37:31Z",
+  "notes": "## v2026.49.9 圓形平面面徑 Ø 與 3D 邊線智慧量測\n- 圓形平面／圓環端面自動反算面徑 Ø（點選圓形端面直接顯示面徑 Ø、半徑 R、外周長、圓心與面積；圓環端面一次顯示外Ø／內Ø／環寬；矩形與多邊形平面新增外框長×寬）\n- 支援直接點選 3D 特徵邊線：圓形邊／圓弧邊直接量測 Ø/R/弧長/圓心，直線邊直接量測邊長，並支援邊對邊平行距／夾角與邊對面量測",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.9",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.8/OpenCADStudio-2026.49.8-windows-x64.zip",
-    "size": 117729409,
-    "sha256": "cbc261668bca96d5bca76786d642935c7d62764a7ec3cbd375c04bd39ba2c8d0"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.9/OpenCADStudio-2026.49.9-windows-x64.zip",
+    "size": 117730879,
+    "sha256": "36f2193dad3feab39b8606358de1cbe38f11a5012668af196f44ed2ff4572eb5"
   }
 }
