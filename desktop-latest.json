@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.5",
-  "published_at": "2026-12-12T03:36:29Z",
-  "notes": "## v2026.49.5 SolidWorks 級完整 2D 工程圖系統（三視圖／等角圖／多刀剖面 A-A/B-B/C-C／ISO 圖框）\n\n- 新增獨立「工程圖」出圖面板，支援一鍵輸出 1:1 精確對齊之標準三視圖（前視／上視／側視，支援第三角法與第一角法）＋等角立體圖（ISOMETRIC）。\n- 支援同頁整合多刀剖面（SECTION A-A、B-B、C-C…，自動依 ASME/ISO 序列編號並跳過 I/O/Q/S/X/Z），自動將各刀剖切線投射標示於對應母正交視圖上，並提供「一鍵 X+Y 雙向剖」快速鍵。\n- 升級所有剖面標示為 ISO 128 / ASME Y14.3 標準：SECTION_CUTLINE 圖層 PHANTOM 長短點劃線＋兩端加粗端帽＋實心方向箭頭＋視圖下方置中 SECTION X-X 標題。\n- 新增圓孔十字中心標記（Center Marks）與可選自動適配 ISO A4~A0 圖框標題欄（含真實第三角法／第一角法投影符號）。",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.5",
+  "version": "2026.49.6",
+  "published_at": "2026-12-12T04:06:43Z",
+  "notes": "## v2026.49.6 商業級 3D 剖面與 2D 出圖面板介面重構\n\n- 頂部工具列移除冗餘之「剖面轉2D」重複按鈕，清晰分群為「分析（3D 剖面／爆炸／量測）」與獨立「出圖（2D 出圖）」。\n- 「3D 剖面檢視」與「2D 工程圖出圖」改為互斥切換面板，杜絕雙卡上下堆疊爆版，切換至 2D 出圖時自動保留 3D 剖切狀態。\n- 統一 2D 出圖中心採三頁籤架構：「單剖 A-A（含快速切 X/Y/Z）」、「標準三視圖」、「完整圖紙（三視圖＋多刀 A-A/B-B/C-C）」，統一底部「開啟至 2D CAD / DXF」按鈕。\n- 全面修復「第三角法／第一角法」折行截字與右側按鈕超出面板裁切之 CSS 排版問題。",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.6",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.5/OpenCADStudio-2026.49.5-windows-x64.zip",
-    "size": 117702179,
-    "sha256": "c325db123db8c880d0f5a995bca944ce961fd2ca80ecb9d8e64ccab575c2ee42"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.6/OpenCADStudio-2026.49.6-windows-x64.zip",
+    "size": 117702167,
+    "sha256": "e30c113f09207bd8844cbd350f3dec2a942d5f68f378066d12be3dfd439ad468"
   }
 }
