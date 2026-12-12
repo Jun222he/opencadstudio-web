@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.6",
-  "published_at": "2026-12-12T04:06:43Z",
-  "notes": "## v2026.49.6 商業級 3D 剖面與 2D 出圖面板介面重構\n\n- 頂部工具列移除冗餘之「剖面轉2D」重複按鈕，清晰分群為「分析（3D 剖面／爆炸／量測）」與獨立「出圖（2D 出圖）」。\n- 「3D 剖面檢視」與「2D 工程圖出圖」改為互斥切換面板，杜絕雙卡上下堆疊爆版，切換至 2D 出圖時自動保留 3D 剖切狀態。\n- 統一 2D 出圖中心採三頁籤架構：「單剖 A-A（含快速切 X/Y/Z）」、「標準三視圖」、「完整圖紙（三視圖＋多刀 A-A/B-B/C-C）」，統一底部「開啟至 2D CAD / DXF」按鈕。\n- 全面修復「第三角法／第一角法」折行截字與右側按鈕超出面板裁切之 CSS 排版問題。",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.6",
+  "version": "2026.49.7",
+  "published_at": "2026-12-12T04:58:15Z",
+  "notes": "## v2026.49.7 2D 端視圖同心圓聚類重建、零微縫收口與乾淨 A-A 標示\n\n- 新增同心破碎圓環聚類還原（螺牙頂圓、雙層同軸孔壁 200+ 段折線直接收斂為單一精準 CIRCLE）與相接圓弧高斯牛頓重擬合（消除外圓弧半徑微漂移折角），同時完整保留真實鍵槽缺口。\n- 修復 HLR 端點微內縮於方塊倒角處產生的 0.02mm 缺角微縫，並自動濾除圓柱 UV 閉合接縫孤立短線。\n- 清理 A-A 剖切線與箭頭畫法，移除放大露餡的三線重影與箭頭內部雜線，全面對齊 SolidWorks 俐落標準 DXF 風格。",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.7",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.6/OpenCADStudio-2026.49.6-windows-x64.zip",
-    "size": 117702167,
-    "sha256": "e30c113f09207bd8844cbd350f3dec2a942d5f68f378066d12be3dfd439ad468"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.7/OpenCADStudio-2026.49.7-windows-x64.zip",
+    "size": 117706420,
+    "sha256": "995316f0e83ee8516a6e8b41aaf05d4b63fab6f76e9c92083b74c07f11df004c"
   }
 }
