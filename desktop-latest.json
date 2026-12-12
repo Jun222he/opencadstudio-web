@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.4",
-  "published_at": "2026-12-11T18:21:21Z",
-  "notes": "## v2026.49.4 2D 剖面圓弧與圓孔精準重建修正\n\n- 升級圓弧擬合為 Kåsa + 高斯牛頓幾何精修，支援 3 弦短弧、不等長弦與微細三角切弦（0.019mm），並將閉合迴路自動旋轉至最佳轉角起點，杜絕圓弧在任意剖切偏移下退化成碎線。\n- 新增單弦弓高、實質弦數與弦長-轉角幾何一致性防護，確保長直線＋斜錐面或 45° 倒角永不誤判為假圓弧。\n- 新增 HLR 投影圓周碎線去重與同心互補圓弧自動合併升格為完整 CIRCLE，徹底清除圓孔重疊毛邊線。",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.4",
+  "version": "2026.49.5",
+  "published_at": "2026-12-12T03:36:29Z",
+  "notes": "## v2026.49.5 SolidWorks 級完整 2D 工程圖系統（三視圖／等角圖／多刀剖面 A-A/B-B/C-C／ISO 圖框）\n\n- 新增獨立「工程圖」出圖面板，支援一鍵輸出 1:1 精確對齊之標準三視圖（前視／上視／側視，支援第三角法與第一角法）＋等角立體圖（ISOMETRIC）。\n- 支援同頁整合多刀剖面（SECTION A-A、B-B、C-C…，自動依 ASME/ISO 序列編號並跳過 I/O/Q/S/X/Z），自動將各刀剖切線投射標示於對應母正交視圖上，並提供「一鍵 X+Y 雙向剖」快速鍵。\n- 升級所有剖面標示為 ISO 128 / ASME Y14.3 標準：SECTION_CUTLINE 圖層 PHANTOM 長短點劃線＋兩端加粗端帽＋實心方向箭頭＋視圖下方置中 SECTION X-X 標題。\n- 新增圓孔十字中心標記（Center Marks）與可選自動適配 ISO A4~A0 圖框標題欄（含真實第三角法／第一角法投影符號）。",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.5",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.4/OpenCADStudio-2026.49.4-windows-x64.zip",
-    "size": 117690133,
-    "sha256": "7e8bf773325a45c87f018b5fe41239d766c33a597a2c9faa7d226d1395c650b4"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.5/OpenCADStudio-2026.49.5-windows-x64.zip",
+    "size": 117702179,
+    "sha256": "c325db123db8c880d0f5a995bca944ce961fd2ca80ecb9d8e64ccab575c2ee42"
   }
 }
