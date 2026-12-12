@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.7",
-  "published_at": "2026-12-12T04:58:15Z",
-  "notes": "## v2026.49.7 2D 端視圖同心圓聚類重建、零微縫收口與乾淨 A-A 標示\n\n- 新增同心破碎圓環聚類還原（螺牙頂圓、雙層同軸孔壁 200+ 段折線直接收斂為單一精準 CIRCLE）與相接圓弧高斯牛頓重擬合（消除外圓弧半徑微漂移折角），同時完整保留真實鍵槽缺口。\n- 修復 HLR 端點微內縮於方塊倒角處產生的 0.02mm 缺角微縫，並自動濾除圓柱 UV 閉合接縫孤立短線。\n- 清理 A-A 剖切線與箭頭畫法，移除放大露餡的三線重影與箭頭內部雜線，全面對齊 SolidWorks 俐落標準 DXF 風格。",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.7",
+  "version": "2026.49.8",
+  "published_at": "2026-12-12T06:40:10Z",
+  "notes": "## v2026.49.8 SolidWorks 級 3D 智慧幾何量測系統\n- 新增 B-rep 幾何特徵解析量測（自動辨識內孔 Ø、外圓柱 Ø、圓角 R、球面 R、圓錐角、平面法線與面積）\n- 智慧雙特徵量測：平行面垂直面距／二面夾角、雙孔孔心距／最小壁厚／最大外距／同軸 ΔR、圓柱軸心至平面距、三點空間夾角與 ΔX/ΔY/ΔZ 正交投影虛線\n- 全面移除巨型黃球，改為固定螢幕像素銳利鎖點準星、即時懸停特徵徽章、多筆量測紀錄清單與一鍵複製數值\n- 2D 工程圖選項「顯示隱藏線」預設關閉（清爽 HLR）並加寬視圖標題底線",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.8",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.7/OpenCADStudio-2026.49.7-windows-x64.zip",
-    "size": 117706420,
-    "sha256": "995316f0e83ee8516a6e8b41aaf05d4b63fab6f76e9c92083b74c07f11df004c"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.8/OpenCADStudio-2026.49.8-windows-x64.zip",
+    "size": 117729409,
+    "sha256": "cbc261668bca96d5bca76786d642935c7d62764a7ec3cbd375c04bd39ba2c8d0"
   }
 }
