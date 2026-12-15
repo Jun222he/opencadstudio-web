@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.9",
-  "published_at": "2026-12-12T13:37:31Z",
-  "notes": "## v2026.49.9 圓形平面面徑 Ø 與 3D 邊線智慧量測\n- 圓形平面／圓環端面自動反算面徑 Ø（點選圓形端面直接顯示面徑 Ø、半徑 R、外周長、圓心與面積；圓環端面一次顯示外Ø／內Ø／環寬；矩形與多邊形平面新增外框長×寬）\n- 支援直接點選 3D 特徵邊線：圓形邊／圓弧邊直接量測 Ø/R/弧長/圓心，直線邊直接量測邊長，並支援邊對邊平行距／夾角與邊對面量測",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.9",
+  "version": "2026.49.10",
+  "published_at": "2026-12-15T02:51:31Z",
+  "notes": "## v2026.49.10 商業級 2D 三視圖品質重構＋3D 頁面與主體 OpenCADStudio 風格統一\n- 2D 三視圖與轉圖全面強化：B-rep 交界平均二面角切線邊控制（預設隱藏光滑相切雜線、完整保留斜錐折線）、嚴格內點 HLR 遮擋消除輪廓破口、2D Overkill 共線合併、物理 3D 螺紋隱藏線降噪 90%、智慧孔標與真實旋轉主軸中心線\n- 2D 出圖中心新增即時 2D 工程圖預覽畫布、6 向正交主視面＋「取目前 3D 視角」、切線邊與各視圖獨立勾選\n- 3D STEP 工作區風格全面對齊主體 OpenCADStudio：採用 Studio Dark 原生冷藍灰色票、貼邊停靠式模型結構面板、原生分頁列與 Ribbon 規格，桌面版自動移除重複標題列並隨主程式深／淺色主題即時同步變色",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.10",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.9/OpenCADStudio-2026.49.9-windows-x64.zip",
-    "size": 117730879,
-    "sha256": "36f2193dad3feab39b8606358de1cbe38f11a5012668af196f44ed2ff4572eb5"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.10/OpenCADStudio-2026.49.10-windows-x64.zip",
+    "size": 117757980,
+    "sha256": "9d888f5016b998501ece8c280cca6e77923b23c79463975feb6344fa7e699843"
   }
 }
