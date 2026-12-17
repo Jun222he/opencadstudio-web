@@ -1,11 +1,11 @@
 {
-  "version": "2026.49.11",
-  "published_at": "2026-12-15T06:45:52Z",
-  "notes": "## v2026.49.11 更新內容\n- 全面修復淺色主題按鈕「黑底黑字」與對比問題：移除硬編碼深灰按鈕色票，對齊主體 OpenCAD Studio 淺色／深色雙主題規範，並讓 2D 工程圖即時預覽畫布隨淺色主題切換白底黑線\n- 根治單剖 A-A 母視圖與標準三視圖 RIGHT 視圖的圓環雜線與徑向 UV 假接縫（恢復正交嚴密遮擋、新增微分幾何平滑母線接縫濾除、精確圓弦矢高收斂與偏心殘弧清除）\n- 修正 ISOMETRIC 等角立體圖長圓錐外輪廓保護（兼顧外輪廓連續性且杜絕內部 3D 螺紋穿透管壁）",
-  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.11",
+  "version": "2026.49.12",
+  "published_at": "2026-12-17T23:35:11Z",
+  "notes": "HLR 升級為解析線段-三角形裁剪 + 2D BVH 加速、每零件獨立剖面 Cap 遮擋聯集、Simulation of Simplicity 共面剖切與 STL 逐分量開閉/平滑區輪廓修正（全 18 項黃金驗收通過，200k 網格效能更快）",
+  "release_page": "https://github.com/Jun222he/opencadstudio-web/releases/tag/v2026.49.12",
   "windows_x64": {
-    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.11/OpenCADStudio-2026.49.11-windows-x64.zip",
-    "size": 117755843,
-    "sha256": "c5b7cc2a17965466e27a1ed0018273d1cf4c62767e4387dc8bec567a1ede6c33"
+    "url": "https://github.com/Jun222he/opencadstudio-web/releases/download/v2026.49.12/OpenCADStudio-2026.49.12-windows-x64.zip",
+    "size": 117759893,
+    "sha256": "934b83fd1e4bc6d5e3f73a1699af83154439e7638a02b7dc5572e60b21c71ecb"
   }
 }
